@@ -1,0 +1,9 @@
+{
+  "name": "ChronoVortex",
+  "description": "Aesthetic comic-book-style world history and alternate-history study app with interactive timeline chronicles, multimedia study cards, and multiverse divergence sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
+
